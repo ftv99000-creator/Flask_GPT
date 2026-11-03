@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+instance/
+tmp/
+test-results/
+
+# Build and dependency artifacts
+build/
+dist/
+*.egg-info/
+node_modules/
+
+# Local operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
